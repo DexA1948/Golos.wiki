@@ -2,7 +2,7 @@
 I thought about using a development methodology to help myself keep track of the whole process and plan ahead. And so this wiki page is to document the overall process and phases. I will keep updating these pages so contributors can have as much information from the start as required as well as help myself understand where I am and plan ahead. 
 
 # Methodology
-Development methodology help divides whole development from start into different phases to help arrange each task in certain places during the whole development cycle. The standard and primitive waterfall methodology, on which must other development methodologies are based, gives a clear view of these phases which include:
+Development methodology help divides whole development from start into different phases to help arrange each task in certain places during the whole development cycle. The standard and primitive waterfall methodology, on which most other development methodologies are based, gives a clear view of these phases which include:
 
 a. Initiation
 b. Planning
