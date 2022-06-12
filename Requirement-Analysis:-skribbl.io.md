@@ -1,5 +1,5 @@
 # skribbl.io
-skribbl is an online multiplayer game. It is a word-guessing game where each player gets a turn to choose a word from randomly provided three words and then draw on the canvas. While a player is drawing on canvas other players should guess the word based on the number of letters, hint provided by the game, and hint provided by the person drawing on canvas. The scoring system rewards quick answers and the drawer also gets some score based on how quick players can guess aided by the hint they provided on canvas. So the aim is to allow other players to quickly guess the correct word while other players compete to be the quickest and finish guessing in short amount of time and also before the timer goes out.  
+skribbl is an online multiplayer game. It is a word-guessing game where each player gets a turn to choose a word from randomly provided three words and then draw on the canvas. While a player is drawing on canvas other players should guess the word based on the number of letters, hint provided by the game, and hint provided by the person drawing on canvas. The scoring system rewards quick answers and the drawer also gets some score based on how quickly players can guess aided by the hint they provided on canvas. So the aim is to allow other players to quickly guess the correct word while other players compete to be the quickest and finish guessing in a short amount of time and also before the timer goes out.  
 
 # Welcome Page
 
@@ -39,4 +39,4 @@ Here is an analysis of the home page for skribbl:
 * Lobbying helps to wait for the other players/friends to join the game before actually starting to play.
 * Communicating with other players (Chatting or if possible voice chats) makes gameplay more fun.
 * Votekick is really important to help protect spam and other inappropriate behaviors. 
-
+* I didn't notice earlier but online games are heavily based on AJAX because you don't reload the page. It changes without reloading using AJAX probably. 
