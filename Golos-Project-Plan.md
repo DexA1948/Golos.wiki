@@ -1,11 +1,11 @@
 # Purpose of this document
 // later
 
-# Golos Purpose
+# Golos Purpose / Scope
 The purpose of this project is to develop 'golo-jodne' into a game that can be played as a multiplayer among friends and enjoyed especially by the Nepali masses. Similarly, it is also a project developer has undertaken to touch and understand the world of software engineering, game development, and market along with learning to create documentation and diagrams for the project. This project will also serve as a subject project for 'CSC364-Software Engineering' and 'CSC368-Technical Writing'. 
 
-# Future Plans
-If possible this project will be developed in '.NET' further to again serve as a project for 'CSC367-NET Centric Computing'. Similarly, the project will be open-sourced to learn about open source projects, manage open source projects on GitHub, and collaborate with other enthusiasts, especially from Nepal. The collaboration will only begin after Golos has been sufficiently developed to serve as a project for mentioned courses. 
+# Future Plans / Out of scope
+As of now, the deployment of Golos to the web isn't defined as a project scope and will definitely be added in the future. Right now the it is only about development and testing on local devices and network. If possible this project will be developed in '.NET' further to again serve as a project for 'CSC367-NET Centric Computing'. Similarly, the project will be open-sourced to learn about open source projects, manage open source projects on GitHub, and collaborate with other enthusiasts, especially from Nepal. The collaboration will only begin after Golos has been sufficiently developed to serve as a project for mentioned courses. 
 
 # Golos goals
 * 'Golo-jodne' shall be developed as a game that can be played in web browsers (PCs) with all required features for gameplay and features that enable multiplayer among a group of friends, lobbying, and scoring.
@@ -22,6 +22,7 @@ If possible this project will be developed in '.NET' further to again serve as a
 Future deliverables
 * Understanding of open-source projects.
 * A network of enthusiast developers.
+* Deployment of Golos to web
 * Will depend on what future developments will aim to.
 
 # Design Principles
@@ -36,25 +37,25 @@ Future deliverables
 // Set some constraints on how you will work on the project
 // Like how much time will you give to project
 
-# Feasibilty Study
-
 # Risk Assessments
+
+
 //falling down a loophole
 //getting frustrated with the time the project is taking and losing motivation
 //exams
 //college works
 
 # Cost Estimate and Cost-Benefit Analysis
-There is almost no monetary investment required for the project. The only investment required is that of time. As said in the economic feasibility study there is certainly some monetary benefit in the project which serves to say that cost-benefit analysis is 0 to something in certain ways. 
+There is almost no monetary investment required for the project. The only investment required is that of time. There is certainly some monetary benefit in the project which serves to say that cost-benefit analysis is 0 to something in certain ways.
 
 # Project Scheduling
 
 # References
-* Project Plan Odessa Mobile Technology Project
-* https://www.petroglyphprojects.com/risk-feasibility-assessments/
 * Scope: A lesson in game design - https://www.gamecareerguide.com/features/508/scope_a_lesson_in_game_design.php#:~:text=The%20%22vision%22%20of%20the%20project,in%20a%20game%20design%20document.
-* RISK ANALYSIS IN FEASIBILITY STUDY OF BUILDING CONSTRUCTION PROJECT: CASE STUDY - PT. PERUSAHAAN GAS NEGARA INDONESIA - Bayu Aditya FIRMANSYAH, Alin VERONIKA and Bambang TRIGUNARSYAH
 * How to Write a Project Plan: Template and Examples - https://www.nuclino.com/articles/project-plan-template-examples
 * A board game design process: Defining the game and its scope - https://uxdesign.cc/a-board-game-design-process-8c2313493ab1
 * Business Plan and SRS document - Ho Chi Minh National University - https://www.slideshare.net/guest24783f/project-plan-and-srs-final
+* Outdoor Adventure Rentals (OAR) Rental Processing System - Baseline Project Plan Report
+* Project Plan Odessa Mobile Technology Project
+* https://www.petroglyphprojects.com/risk-feasibility-assessments/
 
