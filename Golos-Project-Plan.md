@@ -24,9 +24,6 @@ If possible this project will be developed in '.NET' further to again serve as a
 * A network of enthusiast developers.
 * Will depend on what future developments will aim to.
 
-# Scope of the project
-//Idk what to write here since most of scope is covered in goals and deliverables
-
 # Design Principles
 * Fresh and clean
 * Nepalipan and appeals to people first Nepali then other countries
@@ -48,6 +45,9 @@ If possible this project will be developed in '.NET' further to again serve as a
 //college works
 
 # Cost Estimate and Cost-Benefit Analysis
+There is almost no monetary investment required for the project. The only investment required is that of time. As said in 
+
+# Project Scheduling
 
 # References
 * Project Plan Odessa Mobile Technology Project
@@ -55,4 +55,6 @@ If possible this project will be developed in '.NET' further to again serve as a
 * Scope: A lesson in game design - https://www.gamecareerguide.com/features/508/scope_a_lesson_in_game_design.php#:~:text=The%20%22vision%22%20of%20the%20project,in%20a%20game%20design%20document.
 * RISK ANALYSIS IN FEASIBILITY STUDY OF BUILDING CONSTRUCTION PROJECT: CASE STUDY - PT. PERUSAHAAN GAS NEGARA INDONESIA - Bayu Aditya FIRMANSYAH, Alin VERONIKA and Bambang TRIGUNARSYAH
 * How to Write a Project Plan: Template and Examples - https://www.nuclino.com/articles/project-plan-template-examples
+* A board game design process: Defining the game and its scope - https://uxdesign.cc/a-board-game-design-process-8c2313493ab1
+* Business Plan and SRS document - Ho Chi Minh National University - https://www.slideshare.net/guest24783f/project-plan-and-srs-final
 
