@@ -1,7 +1,6 @@
 # Purpose of this document
 // later
 
-
 # Golos Purpose
 The purpose of this project is to develop 'golo-jodne' into a game that can be played as a multiplayer among friends and enjoyed especially by the Nepali masses. Similarly, it is also a project developer has undertaken to touch and understand the world of software engineering, game development, and market along with learning to create documentation and diagrams for the project. This project will also serve as a subject project for 'CSC364-Software Engineering' and 'CSC368-Technical Writing'. 
 
@@ -26,7 +25,7 @@ If possible this project will be developed in '.NET' further to again serve as a
 * Will depend on what future developments will aim to.
 
 # Scope of the project
- 
+//Idk what to write here since most of scope is covered in goals and deliverables
 
 # Design Principles
 * Fresh and clean
@@ -44,8 +43,16 @@ If possible this project will be developed in '.NET' further to again serve as a
 
 # Risk Assessments
 //falling down a loophole
-//getting frustrated with time project is taking and losing motivation
+//getting frustrated with the time the project is taking and losing motivation
 //exams
 //college works
 
-# Cost Estimate and Cost Benefit Analysis
+# Cost Estimate and Cost-Benefit Analysis
+
+# References
+* Project Plan Odessa Mobile Technology Project
+* https://www.petroglyphprojects.com/risk-feasibility-assessments/
+* Scope: A lesson in game design - https://www.gamecareerguide.com/features/508/scope_a_lesson_in_game_design.php#:~:text=The%20%22vision%22%20of%20the%20project,in%20a%20game%20design%20document.
+* RISK ANALYSIS IN FEASIBILITY STUDY OF BUILDING CONSTRUCTION PROJECT: CASE STUDY - PT. PERUSAHAAN GAS NEGARA INDONESIA - Bayu Aditya FIRMANSYAH, Alin VERONIKA and Bambang TRIGUNARSYAH
+* How to Write a Project Plan: Template and Examples - https://www.nuclino.com/articles/project-plan-template-examples
+
