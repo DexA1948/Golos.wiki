@@ -19,7 +19,7 @@ If possible this project will be developed in '.NET' further to again serve as a
 * Additional documentation and UML diagrams for the project.
 * Understanding of software engineering and documentation process.
 
-#Future deliverables
+Future deliverables
 * Understanding of open-source projects.
 * A network of enthusiast developers.
 * Will depend on what future developments will aim to.
@@ -33,7 +33,7 @@ If possible this project will be developed in '.NET' further to again serve as a
 * Don't go into the loophole of finding best practices, do something and decide if it made sense to the project. If it didn't stop it and do other things again. 
 
 # Constraints
-//set some constraints on how you will work on the project
+// Set some constraints on how you will work on the project
 // Like how much time will you give to project
 
 # Feasibilty Study
@@ -45,7 +45,7 @@ If possible this project will be developed in '.NET' further to again serve as a
 //college works
 
 # Cost Estimate and Cost-Benefit Analysis
-There is almost no monetary investment required for the project. The only investment required is that of time. As said in 
+There is almost no monetary investment required for the project. The only investment required is that of time. As said in the economic feasibility study there is certainly some monetary benefit in the project which serves to say that cost-benefit analysis is 0 to something in certain ways. 
 
 # Project Scheduling
 
